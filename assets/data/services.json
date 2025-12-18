@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1",
+        "title": "Mobile App Development",
+        "description": "Creating beautiful, performant mobile applications for iOS and Android using Flutter.",
+        "icon": "phone_iphone",
+        "features": [
+            "Cross-platform development",
+            "Native performance",
+            "Custom UI/UX design",
+            "App store deployment"
+        ]
+    },
+    {
+        "id": "2",
+        "title": "Web Development",
+        "description": "Building responsive and modern web applications with Flutter Web and latest technologies.",
+        "icon": "web",
+        "features": [
+            "Responsive design",
+            "SEO optimization",
+            "Progressive Web Apps",
+            "Cloud deployment"
+        ]
+    },
+    {
+        "id": "3",
+        "title": "UI/UX Design",
+        "description": "Designing intuitive and engaging user interfaces that delight users and drive conversions.",
+        "icon": "palette",
+        "features": [
+            "User research",
+            "Wireframing & prototyping",
+            "Visual design",
+            "Usability testing"
+        ]
+    }
+]

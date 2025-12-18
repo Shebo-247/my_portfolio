@@ -1,0 +1,81 @@
+[
+    {
+        "id": "1",
+        "title": "E-Commerce Platform",
+        "category": "Web Development",
+        "description": "A modern e-commerce platform built with Flutter Web featuring real-time inventory management, secure payment integration, and responsive design.",
+        "imageUrl": "https://images.unsplash.com/photo-1557821552-17105176677c?w=800",
+        "tags": [
+            "Flutter",
+            "Firebase",
+            "Stripe"
+        ],
+        "liveUrl": "https://example.com",
+        "githubUrl": "https://github.com/example"
+    },
+    {
+        "id": "2",
+        "title": "Task Management App",
+        "category": "Mobile App",
+        "description": "Intuitive task management application with drag-and-drop functionality, team collaboration features, and cloud synchronization.",
+        "imageUrl": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800",
+        "tags": [
+            "Flutter",
+            "Riverpod",
+            "SQLite"
+        ],
+        "liveUrl": "https://example.com"
+    },
+    {
+        "id": "3",
+        "title": "Fitness Tracker",
+        "category": "Mobile App",
+        "description": "Comprehensive fitness tracking app with workout plans, nutrition tracking, and progress analytics.",
+        "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+        "tags": [
+            "Flutter",
+            "HealthKit",
+            "Charts"
+        ],
+        "liveUrl": "https://example.com"
+    },
+    {
+        "id": "4",
+        "title": "Real Estate Portal",
+        "category": "Web Development",
+        "description": "Property listing platform with advanced search filters, virtual tours, and mortgage calculator.",
+        "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+        "tags": [
+            "Flutter Web",
+            "Google Maps",
+            "Firebase"
+        ],
+        "liveUrl": "https://example.com"
+    },
+    {
+        "id": "5",
+        "title": "Social Media Dashboard",
+        "category": "Web Development",
+        "description": "Analytics dashboard for social media management with real-time metrics and scheduling features.",
+        "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+        "tags": [
+            "Flutter",
+            "REST API",
+            "Charts"
+        ],
+        "liveUrl": "https://example.com"
+    },
+    {
+        "id": "6",
+        "title": "Recipe Sharing App",
+        "category": "Mobile App",
+        "description": "Community-driven recipe sharing platform with step-by-step cooking guides and ingredient shopping lists.",
+        "imageUrl": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800",
+        "tags": [
+            "Flutter",
+            "Firebase",
+            "ML Kit"
+        ],
+        "liveUrl": "https://example.com"
+    }
+]

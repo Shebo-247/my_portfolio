@@ -1,0 +1,30 @@
+[
+    {
+        "id": "1",
+        "title": "Discovery",
+        "description": "Understanding your business goals, target audience, and project requirements through detailed research and analysis.",
+        "icon": "search",
+        "step": 1
+    },
+    {
+        "id": "2",
+        "title": "Design",
+        "description": "Creating wireframes, prototypes, and high-fidelity designs that align with your brand and user needs.",
+        "icon": "brush",
+        "step": 2
+    },
+    {
+        "id": "3",
+        "title": "Development",
+        "description": "Building your application with clean code, best practices, and regular progress updates.",
+        "icon": "code",
+        "step": 3
+    },
+    {
+        "id": "4",
+        "title": "Launch",
+        "description": "Testing, deployment, and post-launch support to ensure your project's success.",
+        "icon": "rocket_launch",
+        "step": 4
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "id": "1",
+        "name": "Sarah Johnson",
+        "role": "CEO",
+        "company": "TechStart Inc",
+        "message": "Working with Brooklyn was an absolute pleasure. The attention to detail and commitment to delivering a high-quality product exceeded our expectations. Our new mobile app has received fantastic feedback from users!",
+        "avatarUrl": "https://i.pravatar.cc/150?img=1",
+        "rating": 5.0
+    },
+    {
+        "id": "2",
+        "name": "Michael Chen",
+        "role": "Product Manager",
+        "company": "InnovateCo",
+        "message": "Brooklyn transformed our vision into reality with exceptional skill and professionalism. The project was delivered on time and the communication throughout was excellent.",
+        "avatarUrl": "https://i.pravatar.cc/150?img=12",
+        "rating": 5.0
+    },
+    {
+        "id": "3",
+        "name": "Emily Rodriguez",
+        "role": "Founder",
+        "company": "GreenTech Solutions",
+        "message": "I highly recommend Brooklyn for any Flutter development project. The expertise in both design and development resulted in a beautiful, functional application that our users love.",
+        "avatarUrl": "https://i.pravatar.cc/150?img=5",
+        "rating": 5.0
+    }
+]

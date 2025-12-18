@@ -1,0 +1,62 @@
+[
+    {
+        "id": "1",
+        "title": "10 Flutter Tips to Boost Your Productivity",
+        "excerpt": "Discover essential Flutter development tips that will help you write cleaner code and ship faster.",
+        "content": "Flutter has revolutionized mobile development...",
+        "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800",
+        "category": "Development",
+        "publishedDate": "2024-12-01T10:00:00Z",
+        "readTime": 5,
+        "tags": [
+            "Flutter",
+            "Productivity",
+            "Tips"
+        ]
+    },
+    {
+        "id": "2",
+        "title": "Understanding State Management in Flutter",
+        "excerpt": "A comprehensive guide to choosing the right state management solution for your Flutter app.",
+        "content": "State management is one of the most important aspects...",
+        "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800",
+        "category": "Tutorial",
+        "publishedDate": "2024-11-28T14:30:00Z",
+        "readTime": 8,
+        "tags": [
+            "Flutter",
+            "State Management",
+            "Riverpod"
+        ]
+    },
+    {
+        "id": "3",
+        "title": "Building Responsive Layouts in Flutter Web",
+        "excerpt": "Learn how to create beautiful responsive designs that work seamlessly across all devices.",
+        "content": "Responsive design is crucial for web applications...",
+        "imageUrl": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800",
+        "category": "Web Development",
+        "publishedDate": "2024-11-25T09:15:00Z",
+        "readTime": 6,
+        "tags": [
+            "Flutter Web",
+            "Responsive",
+            "UI/UX"
+        ]
+    },
+    {
+        "id": "4",
+        "title": "Optimizing Flutter App Performance",
+        "excerpt": "Best practices and techniques to make your Flutter apps lightning fast.",
+        "content": "Performance optimization is key to user satisfaction...",
+        "imageUrl": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800",
+        "category": "Performance",
+        "publishedDate": "2024-11-20T16:45:00Z",
+        "readTime": 7,
+        "tags": [
+            "Flutter",
+            "Performance",
+            "Optimization"
+        ]
+    }
+]
